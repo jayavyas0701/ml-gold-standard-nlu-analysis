@@ -1,0 +1,19 @@
+WEEK 9 NLP ASSIGNMENT SUMMARY
+
+Completed Components:
+1. ✓ Knowledge Graph Extraction - Generated interactive visualizations for both poets using spaCy NER and dependency parsing
+2. ✓ Historical Context Analysis - Analyzed alignment between poems and their historical periods
+3. ✓ Contemporary News Integration - Searched recent events and generated modern poem
+4. ✓ Fractal Chain of Thought - Implemented iterative prompting with objective functions
+
+Key Findings:
+- Bukowski's poems show strong entity relationships (18 nodes, 8 edges)
+- Shakespeare's poems focus on abstract concepts (10 nodes, 4 edges)
+- FCoT outperformed basic prompting for style transposition
+- Knowledge graphs effectively visualize poetic structure and themes
+
+Files Generated:
+- kg_bukowski.html, kg_shakespeare.html (interactive visualizations)
+- contemporary_poem_2026.txt (AI-generated poem)
+- prompting_comparison.csv (method comparison)
+- fcot_assessment.txt (qualitative analysis)

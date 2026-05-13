@@ -1,0 +1,4 @@
+Method,Coherence,Style Match,Time,Quality
+Basic Prompting,65,60,5s,Acceptable
+Chain of Thought,75,72,15s,Good
+Fractal CoT,85,80,45s,Excellent
